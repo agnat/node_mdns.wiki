@@ -81,7 +81,7 @@ var r0 = '_http._tcp,_api-v1'                                   // string form
 
 In fact all of these are legal constructor arguments for ServiceType. JSON (de-)serialization works too. And finally there is makeServiceType(...) which turns any representation into a ServiceType object unless it already is one.
 
-Note: mdns liberally makes up service types for testing purposes and it is probably OK if you do the same for your media art project or something. But if you ship a product you should register your service type with the IANA.
+Note: mdns liberally makes up service types for testing purposes and it is probably OK if you do the same for your media art project or something. But if you ship a product you should register your service type with the [IANA](http://www.iana.org/form/ports-services).
 
 ### Subtypes
 TBD.
